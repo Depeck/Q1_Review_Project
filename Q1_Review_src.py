@@ -51,8 +51,7 @@ while count < 3:
 
     age = randint(1, 100)
     if age < 13 or age > 65:
-        print(f"You qualify for a discount!\n")
-    print()
+        print(f"Nice age!\n")
 
     x = 10; y = 5; print(not (x > y and y == 5))
     print()

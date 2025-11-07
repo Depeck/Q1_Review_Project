@@ -186,8 +186,7 @@ while count < 3:
 ```python
     age = randint(1, 100)
     if age < 13 or age > 65:
-        print("You qualify for a discount!")
-    print()
+        print(f"Nice age!\n")
 ```
 
 ##### F3. Explain the term **Boolean Expression**.
@@ -212,7 +211,11 @@ if age < 18:
 ### **G. Functions and Scope (5 Questions)**
 
 ##### G1. What is the syntax for defining a function in Python? Include all necessary components (keyword, name, parentheses, colon).
-* The syntax for defining a function is ***name, assignment operator, value***
+* The syntax for defining a function is
+```py
+def funct():
+    pass
+```
 
 ##### G2. Define a function called `add_numbers` that takes two parameters, `a` and `b`, and uses the **`return`** statement to send their sum back to the caller.
 *Include your code snippet here*
